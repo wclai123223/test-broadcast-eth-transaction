@@ -1,0 +1,33 @@
+# Ethereum Transaction Sender - Environment Variables
+# Copy this file to .env and fill in your values
+# Or set these as environment variables in your shell
+
+# Required: Your BIP39 seed phrase (12 or 24 words)
+# WARNING: Never commit your real seed phrase to version control!
+MNEMONIC=
+
+# Optional: Network to use (sepolia, goerli, holesky, or mainnet)
+# Default: sepolia (testnet)
+NETWORK=sepolia
+
+# Optional: Custom RPC endpoint URL
+# If not set, will use default public RPC for the selected network
+# Examples:
+#   Mainnet: https://eth.llamarpc.com
+#   Sepolia: https://rpc.sepolia.org
+#   Goerli: https://rpc.ankr.com/eth_goerli
+#   Holesky: https://rpc.holesky.ethpandaops.io
+RPC_URL=
+
+# Required: Recipient Ethereum address
+TO_ADDRESS=
+
+# Optional: Amount to send in wei (smallest unit of ETH)
+# Default: 1000000000000000 (0.001 ETH)
+# Examples:
+#   0.001 ETH = 1000000000000000 wei
+#   0.01 ETH  = 10000000000000000 wei
+#   0.1 ETH   = 100000000000000000 wei
+#   1 ETH     = 1000000000000000000 wei
+AMOUNT=
+
